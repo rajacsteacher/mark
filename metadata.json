@@ -1,0 +1,5 @@
+{
+  "name": "Copy of GradeWise AI",
+  "description": "An intelligent student marks viewer that parses teacher-uploaded spreadsheets using Gemini AI to automatically map columns and generate personalized student performance insights.",
+  "requestFramePermissions": []
+}
